@@ -84,7 +84,7 @@ export function AddTaskRow({ defaultDate, defaultGroupId }: AddTaskRowProps) {
 
   return (
     <form className="add-task-wrap pt-3.5 pb-1.5" onSubmit={handleSubmit}>
-      <div className="border-border-strong/50 has-[textarea:focus-visible]:border-ring has-[textarea:focus-visible]:outline-ring flex items-center gap-2.5 rounded-xl border px-3 py-1.5 transition-colors has-[textarea:focus-visible]:outline-2 has-[textarea:focus-visible]:-outline-offset-2">
+      <div className="border-border-strong/50 flex items-center gap-2.5 rounded-xl border px-3 py-1.5">
         <textarea
           ref={inputRef}
           value={title}
