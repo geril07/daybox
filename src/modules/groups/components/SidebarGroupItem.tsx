@@ -212,7 +212,7 @@ export function SidebarGroupItem({
             handleSave()
           }}
           onKeyDown={handleKeyDown}
-          className="focus-indicator text-foreground min-w-0 flex-1 border-none bg-transparent text-sm"
+          className="text-foreground min-w-0 flex-1 border-none bg-transparent text-sm outline-none"
         />
       ) : (
         <span className="min-w-0 flex-1 truncate">{group.name}</span>

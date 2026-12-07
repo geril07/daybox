@@ -298,7 +298,7 @@ export function TaskRow({
               rows={1}
               aria-label="Edit task title (Shift+Enter for new line)"
               title="Shift+Enter for a new line"
-              className="focus-indicator text-foreground m-0 block min-h-[19px] w-full resize-none overflow-hidden border-none bg-transparent p-0 text-sm leading-[19px] font-[450]"
+              className="text-foreground m-0 block min-h-[19px] w-full resize-none overflow-hidden border-none bg-transparent p-0 text-sm leading-[19px] font-[450] outline-none"
               style={{ caretColor: 'var(--accent)' }}
             />
           ) : (
