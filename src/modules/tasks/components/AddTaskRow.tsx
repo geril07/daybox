@@ -103,7 +103,7 @@ export function AddTaskRow({ defaultDate, defaultGroupId }: AddTaskRowProps) {
             onChange={setStickyGroupId}
             triggerProps={{
               className:
-                'focus-indicator border-border-strong/60 text-muted-foreground hover:border-border-strong hover:text-fg flex min-w-0 max-w-[45%] shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs transition-colors duration-140',
+                'focus-indicator text-muted-foreground hover:text-fg flex min-w-0 max-w-[45%] shrink-0 items-center gap-1.5 rounded-full px-2.5 py-1 text-xs transition-colors duration-140',
               title: currentGroup.name,
             }}
           >
